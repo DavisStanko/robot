@@ -28,6 +28,4 @@ Commands are all prefixed with `!`. The bot will ignore any messages that do not
 
 ## License
 
-This project is licensed under the [GPL-3.0](LICENSE.md)
-GNU General Public License - see the [LICENSE.md](LICENSE.md) file for
-details.
+This project uses the GPL-3.0 license. See the [LICENSE.md](LICENSE.md) file for details.
